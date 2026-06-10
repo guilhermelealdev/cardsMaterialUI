@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Coiny&family=Lacquer&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Sono:MONO@1&family=Walter+Turncoat&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-align: center;
+}
+main{
+  background-color: #444d57;
+  border-radius: 8px;
+  height: 85vh;
+  width: 35vw;
+  display: flex;
+  align-self: center;
+  justify-self: center;
+  border: solid #4e5864 1px;
+  box-shadow: 0px 0px 25px rgba(255, 255, 255, 0.132);
+}
+h1{
+  margin:30px;
+  margin-top: 15px;
+  margin-bottom: 10px;
+  color: white;
+  font-family: "Roboto Condensed"
+}
