@@ -16,6 +16,7 @@ main{
   justify-self: center;
   border: solid #4e5864 1px;
   box-shadow: 0px 0px 25px rgba(255, 255, 255, 0.132);
+  transition: ease-in-out 0.25s;
 }
 h1{
   margin:30px;
@@ -23,4 +24,9 @@ h1{
   margin-bottom: 10px;
   color: white;
   font-family: "Roboto Condensed"
+}
+main:hover{
+  transition: ease-in-out 0.25s;
+  transform: translateY(-15px);
+  cursor: pointer;
 }
